@@ -130,8 +130,6 @@ export function OnboardingPage() {
   const [loadingDistricts, setLoadingDistricts] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState('');
-  const [termsAccepted, setTermsAccepted] = useState(false);
-  const [privacyAccepted, setPrivacyAccepted] = useState(false);
 
   const showPasswordField = !pending?.password;
   const isSenior = needsStream(selectedClass);
@@ -285,8 +283,7 @@ export function OnboardingPage() {
     };
   }, [selectedState]);
 
-  const canSubmit =
-    Boolean(termsAccepted && privacyAccepted) && !isSaving && !bootLoading;
+  const canSubmit = !isSaving && !bootLoading;
 
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
@@ -339,14 +336,6 @@ export function OnboardingPage() {
     }
     if (trimmedCity.length < 2) {
       setError('Please enter a valid city.');
-      return;
-    }
-    if (!termsAccepted) {
-      setError('Please agree to the Terms & Conditions to continue.');
-      return;
-    }
-    if (!privacyAccepted) {
-      setError('Please confirm you have read the Privacy Policy to continue.');
       return;
     }
 
@@ -663,59 +652,26 @@ export function OnboardingPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col items-center gap-2.5 px-3 py-3">
-                    <div className="flex items-center justify-center gap-2.5 text-sm text-slate-700">
-                      <input
-                        id="terms_accept"
-                        type="checkbox"
-                        className="size-4 shrink-0 accent-[#00a897]"
-                        checked={termsAccepted}
-                        onChange={(e) => {
-                          setTermsAccepted(e.target.checked);
-                          setError('');
-                        }}
-                      />
-                      <p className="leading-relaxed text-center">
-                        <label htmlFor="terms_accept" className="cursor-pointer">
-                          I agree to the{' '}
-                        </label>
-                        <a
-                          href="/terms-and-conditions"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-bold text-blue-600 underline decoration-blue-600/40 underline-offset-2 transition hover:text-blue-700"
-                        >
-                          Terms & Conditions
-                        </a>
-                      </p>
-                    </div>
-
-                    <div className="flex items-center justify-center gap-2.5 text-sm text-slate-700">
-                      <input
-                        id="privacy_accept"
-                        type="checkbox"
-                        className="size-4 shrink-0 accent-[#00a897]"
-                        checked={privacyAccepted}
-                        onChange={(e) => {
-                          setPrivacyAccepted(e.target.checked);
-                          setError('');
-                        }}
-                      />
-                      <p className="leading-relaxed text-center">
-                        <label htmlFor="privacy_accept" className="cursor-pointer">
-                          I have read the{' '}
-                        </label>
-                        <a
-                          href="/privacy-policy"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-bold text-blue-600 underline decoration-blue-600/40 underline-offset-2 transition hover:text-blue-700"
-                        >
-                          Privacy Policy
-                        </a>
-                      </p>
-                    </div>
-                  </div>
+                  <p className="px-3 py-3 text-center text-[11px] font-medium leading-4 text-slate-900">
+                    By creating an onboarding, you agree to{' '}
+                    <a
+                      href="/terms-and-conditions"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold text-[#14B8A6] underline underline-offset-2 transition hover:text-[#0F766E]"
+                    >
+                      Terms & Conditions
+                    </a>
+                    {' and '}
+                    <a
+                      href="/privacy-policy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold text-[#14B8A6] underline underline-offset-2 transition hover:text-[#0F766E]"
+                    >
+                      Privacy Policy
+                    </a>
+                  </p>
 
                   <AuthPrimaryButton
                     loading={isSaving}
