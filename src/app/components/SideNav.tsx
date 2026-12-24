@@ -1,4 +1,4 @@
-import { Loader2, LogOut, Menu, UserCircle, X } from 'lucide-react';
+import { ChevronDown, Loader2, LogOut, Menu, UserCircle, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { hasPaymentAuthSession, performPaymentLogout } from '../lib/auth-session';
@@ -43,11 +43,18 @@ const classDropdown: NavDropdown = {
   ],
 };
 
+const modelPaperDropdown: NavDropdown = {
+  label: 'Model Paper 2027',
+  items: [
+    { label: '10th Model Paper 2027', href: '/10th-model-paper-2027' },
+  ],
+};
+
 const trailingNavItems: NavItem[] = [
   { label: 'Contact Us', href: '/contact-us' },
 ];
 
-const navDropdowns: NavDropdown[] = [boardDropdown, classDropdown];
+const navDropdowns: NavDropdown[] = [boardDropdown, classDropdown, modelPaperDropdown];
 
 /** Match Hero “Register Now” CTA — #0F8F84 · radius 10 */
 const CTA = '#0F8F84';
@@ -101,14 +108,15 @@ function NavDropdownMenu({
         <button
           type="button"
           onClick={() => onToggle(dropdown.label)}
-          className={`flex w-full items-center rounded-[10px] px-4 py-3 text-sm font-medium transition-colors ${
+          className={`flex w-full items-center justify-between rounded-[10px] px-4 py-3 text-sm font-medium transition-colors ${
             isActive
               ? 'font-semibold text-white'
               : 'text-slate-600 hover:bg-slate-100 hover:text-slate-950'
           }`}
           style={isActive ? { backgroundColor: CTA } : undefined}
         >
-          {dropdown.label}
+          <span>{dropdown.label}</span>
+          <ChevronDown className={`size-4 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
         </button>
         {isOpen ? (
           <div
@@ -143,7 +151,7 @@ function NavDropdownMenu({
   return (
     <div className="group relative shrink-0">
       <div
-        className={`inline-flex max-h-9 cursor-default items-center rounded-[10px] px-2.5 py-1 text-xs font-semibold transition-colors xl:px-3 xl:py-1.5 xl:text-sm ${
+        className={`inline-flex max-h-9 cursor-default items-center gap-1 whitespace-nowrap rounded-[10px] px-2.5 py-1 text-xs font-semibold transition-colors xl:px-3 xl:py-1.5 xl:text-sm ${
           isActive
             ? 'bg-white'
             : 'text-slate-600 group-hover:bg-white group-hover:text-slate-950'
@@ -155,8 +163,9 @@ function NavDropdownMenu({
         }
       >
         <span>{dropdown.label}</span>
+        <ChevronDown className="size-3.5 opacity-60" />
       </div>
-      <div className="pointer-events-none invisible absolute left-0 top-[calc(100%+0.125rem)] z-[120] min-w-[180px] opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100">
+      <div className="pointer-events-none invisible absolute left-0 top-[calc(100%+0.125rem)] z-[120] min-w-[200px] opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100">
         <div
           className="overflow-hidden rounded-[10px] border bg-white py-1 shadow-lg"
           style={{ borderColor: `${CTA}33` }}
@@ -200,7 +209,7 @@ function NavLinks({
 
   const linkClass = (isActive: boolean) =>
     variant === 'desktop'
-      ? `inline-flex max-h-9 items-center rounded-[10px] px-2.5 py-1 text-xs font-semibold transition-colors xl:px-3 xl:py-1.5 xl:text-sm ${
+      ? `inline-flex max-h-9 items-center whitespace-nowrap rounded-[10px] px-2.5 py-1 text-xs font-semibold transition-colors xl:px-3 xl:py-1.5 xl:text-sm ${
           isActive
             ? 'bg-white'
             : 'text-slate-600 hover:bg-white hover:text-slate-950'

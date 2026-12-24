@@ -23,6 +23,7 @@ export default defineConfig({
         '/bihar-board-question-bank',
         '/class-10-question-bank',
         '/class-12-question-bank',
+        '/10th-model-paper-2027',
         '/blog/bihar-board-class-12-previous-year-questions',
         '/blog/cbse-class-10-most-repeated-questions',
         '/choose-plan'

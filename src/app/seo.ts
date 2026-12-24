@@ -122,6 +122,12 @@ export const pageMeta = {
       'Class 12 question bank mein CBSE aur Bihar Board ke previous year questions. Physics, Chemistry, Biology, Maths, Accountancy, Economics, History practice.',
     path: '/class-12-question-bank',
   },
+  modelPaper2027Class10: {
+    title: '10th Model Paper 2027 | Bihar Board (BSEB) Class 10 PDF Download | Prepmagic',
+    description:
+      'Download free Bihar Board (BSEB) Class 10 Matric Model Paper 2027 PDFs for Hindi, Sanskrit, Mathematics, Science, English, and Social Science.',
+    path: '/10th-model-paper-2027',
+  },
   blogBiharClass12Questions: {
     title: 'Bihar Board Class 12 Previous Year Questions 2026 | Prepmagic Blog',
     description:

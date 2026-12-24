@@ -20,6 +20,7 @@ import { SignUpPage } from './components/SignUpPage';
 import { VerifyMobilePage } from './components/VerifyMobilePage';
 import { OnboardingPage } from './components/OnboardingPage';
 import { AboutPage } from './components/AboutPage';
+import { ModelPaper2027Page } from './components/ModelPaper2027Page';
 import { DeleteAccountPage } from './components/DeleteAccountPage';
 import { SideNav } from './components/SideNav';
 import { SmoothScroll } from './components/SmoothScroll';
@@ -118,6 +119,10 @@ export default function App() {
     path === '/bihar-board-class-12-question-bank'
   ) {
     return <SeoLandingPage page="class12QuestionBank" />;
+  }
+
+  if (path === '/10th-model-paper-2027') {
+    return <ModelPaper2027Page />;
   }
 
   if (path === '/blog/bihar-board-class-12-previous-year-questions') {
