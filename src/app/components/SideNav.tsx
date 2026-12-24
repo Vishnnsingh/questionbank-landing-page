@@ -36,10 +36,10 @@ const boardDropdown: NavDropdown = {
 };
 
 const classDropdown: NavDropdown = {
-  label: 'Class',
+  label: 'Question Bank 2027',
   items: [
-    { label: 'Class 10', href: '/class-10-question-bank' },
-    { label: 'Class 12', href: '/class-12-question-bank' },
+    { label: '10th Question Bank 2027', href: '/class-10-question-bank' },
+    { label: '12th Question Bank 2027', href: '/class-12-question-bank' },
   ],
 };
 
@@ -47,6 +47,7 @@ const modelPaperDropdown: NavDropdown = {
   label: 'Model Paper 2027',
   items: [
     { label: '10th Model Paper 2027', href: '/10th-model-paper-2027' },
+    { label: '12th Model Paper 2027', href: '/12th-model-paper-2027' },
   ],
 };
 

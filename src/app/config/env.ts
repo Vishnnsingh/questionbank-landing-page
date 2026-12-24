@@ -9,11 +9,21 @@ function stripTrailingSlash(value: string): string {
 const LOOPBACK = new Set(['localhost', '127.0.0.1', '0.0.0.0', '::1']);
 
 const DIRECT_API = 'https://api.prepmagic.in';
+const LOCAL_API = 'http://localhost:5000';
 const SITE = 'https://prepmagic.in';
+
+function isLocalBrowserOrDev(): boolean {
+  if (typeof window !== 'undefined') {
+    const pageHost = String(window.location.hostname || '').toLowerCase();
+    if (LOOPBACK.has(pageHost)) return true;
+  }
+  return Boolean(import.meta.env.DEV);
+}
 
 /**
  * On production landing host, force same-origin API so the browser never needs
  * the bare VPS IP (which some Wi‑Fi time out). Vercel rewrites /api/* → backend.
+ * In local dev / localhost, point to local backend port 5000 by default.
  */
 function resolveApiBase(configured: string): string {
   if (typeof window !== 'undefined') {
@@ -23,7 +33,8 @@ function resolveApiBase(configured: string): string {
     }
   }
 
-  const raw = stripTrailingSlash(configured || DIRECT_API);
+  const fallback = isLocalBrowserOrDev() ? LOCAL_API : DIRECT_API;
+  const raw = stripTrailingSlash(configured || fallback);
   if (typeof window === 'undefined') return raw;
   try {
     const url = new URL(
@@ -31,8 +42,8 @@ function resolveApiBase(configured: string): string {
     );
     const pageHost = String(window.location.hostname || '').toLowerCase();
     const apiHost = String(url.hostname || '').toLowerCase();
-    if (LOOPBACK.has(apiHost) && pageHost && !LOOPBACK.has(pageHost)) {
-      url.hostname = pageHost;
+    if (LOOPBACK.has(apiHost) && pageHost) {
+      url.hostname = LOOPBACK.has(pageHost) ? pageHost : pageHost;
       return stripTrailingSlash(url.toString());
     }
   } catch {
@@ -41,12 +52,13 @@ function resolveApiBase(configured: string): string {
   return raw;
 }
 
-export const API_BASE = resolveApiBase(
-  readEnv('VITE_API_BASE_URL') || DIRECT_API,
-);
+export const API_BASE = resolveApiBase(readEnv('VITE_API_BASE_URL'));
 
-/** Direct backend + same-origin — rotate on connection timeout. */
+/** Direct backend + same-origin — rotate on connection timeout (local dev stays on 5000). */
 export const API_BASE_CANDIDATES = (() => {
+  if (isLocalBrowserOrDev() && !readEnv('VITE_API_BASE_URL')) {
+    return [API_BASE];
+  }
   const list = [
     API_BASE,
     SITE,

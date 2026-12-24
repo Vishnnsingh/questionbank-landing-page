@@ -9,7 +9,7 @@ import { generalFaqs } from './lib/faq-data';
 
 export { SITE_URL, SUPPORT_EMAIL };
 export const SITE_NAME = 'Prepmagic';
-export const SUPPORT_PHONE = '7837068345';
+export const SUPPORT_PHONE = '8084048167';
 export const PRODUCT_IMAGE_URL = `${SITE_URL}/images/og-homepage.jpg`;
 
 export const products = [
@@ -99,27 +99,27 @@ export const pageMeta = {
     path: '/delete-account',
   },
   cbseQuestionBank: {
-    title: 'CBSE Question Bank 2025-26 | Class 10 & 12 Previous Year Questions | Prepmagic',
+    title: 'CBSE Question Bank 2026-27 | Class 10 & 12 Previous Year Questions | Prepmagic',
     description:
-      'CBSE question bank mein 20,000+ previous year questions, MCQ, subjective, short aur long answer questions. Class 10 aur 12 ke liye Prepmagic question practice.',
+      'CBSE question bank 2026-27 mein 20,000+ previous year questions, MCQ, subjective, short aur long answer questions. Class 10 aur 12 ke liye 2027 board exam preparation.',
     path: '/cbse-question-bank',
   },
   biharBoardQuestionBank: {
-    title: 'Bihar Board Question Bank 2025-26 | BSEB Class 10 & 12 Questions | Prepmagic',
+    title: 'Bihar Board Question Bank 2026-27 | BSEB Class 10 & 12 Questions | Prepmagic',
     description:
-      'Bihar Board BSEB question bank mein 20,000+ previous year questions. Class 10 aur 12 ke Objective, Subjective, Short aur Long Answer questions.',
+      'Bihar Board BSEB question bank 2026-27 mein 20,000+ previous year questions. Class 10 aur 12 ke Objective, Subjective, Short aur Long Answer questions.',
     path: '/bihar-board-question-bank',
   },
   class10QuestionBank: {
-    title: 'Class 10 Question Bank 2025-26 | CBSE & Bihar Board | Prepmagic',
+    title: '10th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 10 | Prepmagic',
     description:
-      'Class 10 question bank mein CBSE aur Bihar Board ke 20,000+ previous year questions. Mathematics, Science, Social Science, Hindi, English practice.',
+      'Class 10 question bank 2026-27 (2027 board exam) mein CBSE aur Bihar Board ke 20,000+ previous year questions. Mathematics, Science, Social Science, Hindi, English practice.',
     path: '/class-10-question-bank',
   },
   class12QuestionBank: {
-    title: 'Class 12 Question Bank 2025-26 | CBSE & Bihar Board | Prepmagic',
+    title: '12th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 12 | Prepmagic',
     description:
-      'Class 12 question bank mein CBSE aur Bihar Board ke previous year questions. Physics, Chemistry, Biology, Maths, Accountancy, Economics, History practice.',
+      'Class 12 question bank 2026-27 (2027 board exam) mein CBSE aur Bihar Board ke previous year questions. Physics, Chemistry, Biology, Maths, Accountancy, Economics, History practice.',
     path: '/class-12-question-bank',
   },
   modelPaper2027Class10: {
@@ -128,16 +128,22 @@ export const pageMeta = {
       'Download free Bihar Board (BSEB) Class 10 Matric Model Paper 2027 PDFs for Hindi, Sanskrit, Mathematics, Science, English, and Social Science.',
     path: '/10th-model-paper-2027',
   },
-  blogBiharClass12Questions: {
-    title: 'Bihar Board Class 12 Previous Year Questions 2026 | Prepmagic Blog',
+  modelPaper2027Class12: {
+    title: '12th Model Paper 2027 | Bihar Board (BSEB) Class 12 PDF Download | Prepmagic',
     description:
-      'Bihar Board Class 12 Inter previous year questions, BSEB exam pattern, important subjects, and 2026 preparation strategy.',
+      'Download free Bihar Board (BSEB) Class 12 Intermediate Model Paper 2027 PDFs for Science, Commerce, Arts, Hindi, and English.',
+    path: '/12th-model-paper-2027',
+  },
+  blogBiharClass12Questions: {
+    title: 'Bihar Board Class 12 Previous Year Questions 2027 | Prepmagic Blog',
+    description:
+      'Bihar Board Class 12 Inter previous year questions, BSEB exam pattern, important subjects, and 2027 preparation strategy.',
     path: '/blog/bihar-board-class-12-previous-year-questions',
   },
   blogCbseClass10RepeatedQuestions: {
-    title: 'CBSE Class 10 Most Repeated Questions | Prepmagic Blog',
+    title: 'CBSE Class 10 Most Repeated Questions 2027 | Prepmagic Blog',
     description:
-      'CBSE Class 10 board exam ke most repeated questions, important chapters, and subject-wise board preparation guide.',
+      'CBSE Class 10 board exam 2027 ke most repeated questions, important chapters, and subject-wise board preparation guide.',
     path: '/blog/cbse-class-10-most-repeated-questions',
   },
 };

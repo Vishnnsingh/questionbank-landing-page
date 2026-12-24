@@ -79,7 +79,28 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-3 border-t border-slate-800 pt-8 text-sm text-slate-400 sm:gap-x-6">
+        <div className="mt-10 flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-slate-800 pt-6 text-xs text-slate-400 sm:gap-x-6 sm:text-sm">
+          <a href="/10th-model-paper-2027" className="transition-colors hover:text-teal-400">
+            10th Model Paper 2027
+          </a>
+          <a href="/12th-model-paper-2027" className="transition-colors hover:text-teal-400">
+            12th Model Paper 2027
+          </a>
+          <a href="/class-10-question-bank" className="transition-colors hover:text-teal-400">
+            10th Question Bank 2027
+          </a>
+          <a href="/class-12-question-bank" className="transition-colors hover:text-teal-400">
+            12th Question Bank 2027
+          </a>
+          <a href="/cbse-question-bank" className="transition-colors hover:text-teal-400">
+            CBSE Question Bank 2026-27
+          </a>
+          <a href="/bihar-board-question-bank" className="transition-colors hover:text-teal-400">
+            Bihar Board Question Bank 2026-27
+          </a>
+        </div>
+
+        <div className="mt-6 flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-3 border-t border-slate-800/80 pt-6 text-sm text-slate-400 sm:gap-x-6">
           <p>Copyright 2026 Kavioninnovation</p>
           <a href="/privacy-policy" className="transition-colors hover:text-teal-400">
             Privacy Policy

@@ -21,6 +21,7 @@ import { VerifyMobilePage } from './components/VerifyMobilePage';
 import { OnboardingPage } from './components/OnboardingPage';
 import { AboutPage } from './components/AboutPage';
 import { ModelPaper2027Page } from './components/ModelPaper2027Page';
+import { OfferPopupModal } from './components/OfferPopupModal';
 import { DeleteAccountPage } from './components/DeleteAccountPage';
 import { SideNav } from './components/SideNav';
 import { SmoothScroll } from './components/SmoothScroll';
@@ -107,6 +108,7 @@ export default function App() {
 
   if (
     path === '/class-10-question-bank' ||
+    path === '/10th-question-bank-2027' ||
     path === '/cbse-class-10-question-bank' ||
     path === '/bihar-board-class-10-question-bank'
   ) {
@@ -115,6 +117,7 @@ export default function App() {
 
   if (
     path === '/class-12-question-bank' ||
+    path === '/12th-question-bank-2027' ||
     path === '/cbse-class-12-question-bank' ||
     path === '/bihar-board-class-12-question-bank'
   ) {
@@ -122,7 +125,11 @@ export default function App() {
   }
 
   if (path === '/10th-model-paper-2027') {
-    return <ModelPaper2027Page />;
+    return <ModelPaper2027Page classLevel="10" />;
+  }
+
+  if (path === '/12th-model-paper-2027') {
+    return <ModelPaper2027Page classLevel="12" />;
   }
 
   if (path === '/blog/bihar-board-class-12-previous-year-questions') {
@@ -136,6 +143,7 @@ export default function App() {
   return (
     <>
       <SEO page="home" />
+      <OfferPopupModal />
       <SmoothScroll>
         <div className="min-h-screen bg-white">
           <SideNav />

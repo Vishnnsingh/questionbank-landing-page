@@ -50,8 +50,11 @@ export default defineConfig({
         '/cbse-question-bank',
         '/bihar-board-question-bank',
         '/class-10-question-bank',
+        '/10th-question-bank-2027',
         '/class-12-question-bank',
+        '/12th-question-bank-2027',
         '/10th-model-paper-2027',
+        '/12th-model-paper-2027',
         '/blog/bihar-board-class-12-previous-year-questions',
         '/blog/cbse-class-10-most-repeated-questions',
         '/choose-plan'

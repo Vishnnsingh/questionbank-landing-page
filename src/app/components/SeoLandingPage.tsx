@@ -82,11 +82,11 @@ const seoPages: Record<
   }
 > = {
   cbseQuestionBank: {
-    eyebrow: 'CBSE Question Bank',
-    title: 'CBSE Question Bank 2025-26 | Class 10 & 12 Previous Year Questions',
+    eyebrow: 'CBSE Question Bank 2026-27',
+    title: 'CBSE Question Bank 2026-27 | Class 10 & 12 Previous Year Questions',
     intro:
-      'Prepmagic par CBSE Class 10 aur Class 12 ke 20,000+ previous year questions practice karo. Objective, short answer, long answer, case-based questions, aur chapter-wise board exam practice ek jagah.',
-    highlights: ['20,000+ CBSE questions', 'Class 10 & 12', 'MCQ + subjective practice', 'INR pricing'],
+      'Prepmagic par CBSE Class 10 aur Class 12 (2026-27 / 2027 board exam) ke 20,000+ previous year questions practice karo. Objective, short answer, long answer, case-based questions, aur chapter-wise board exam practice ek jagah.',
+    highlights: ['20,000+ CBSE questions', 'Class 10 & 12 (2027)', 'MCQ + subjective practice', 'INR pricing'],
     sections: [
       {
         title: 'CBSE Class 10 Question Bank',
@@ -123,11 +123,11 @@ const seoPages: Record<
     ],
   },
   biharBoardQuestionBank: {
-    eyebrow: 'Bihar Board Question Bank',
-    title: 'Bihar Board Question Bank 2025-26 | BSEB Class 10 & 12 Previous Year Questions',
+    eyebrow: 'Bihar Board Question Bank 2026-27',
+    title: 'Bihar Board Question Bank 2026-27 | BSEB Class 10 & 12 Previous Year Questions',
     intro:
-      'Bihar Board students ke liye Prepmagic me 20,000+ BSEB previous year questions, Objective MCQ, short answer, long answer, aur subject-wise practice available hai.',
-    highlights: ['20,000+ BSEB questions', 'Matric + Inter', 'Objective questions focus', 'Hindi + English support'],
+      'Bihar Board students ke liye Prepmagic me 20,000+ BSEB previous year questions (2026-27 / 2027 exam), Objective MCQ, short answer, long answer, aur subject-wise practice available hai.',
+    highlights: ['20,000+ BSEB questions', 'Matric + Inter 2027', 'Objective questions focus', 'Hindi + English support'],
     sections: [
       {
         title: 'Bihar Board Class 10 Matric',
@@ -163,11 +163,11 @@ const seoPages: Record<
     ],
   },
   class10QuestionBank: {
-    eyebrow: 'Class 10',
-    title: 'Class 10 Question Bank 2025-26 | CBSE & Bihar Board 10th Previous Year Questions',
+    eyebrow: 'Class 10 · 2026-27',
+    title: '10th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 10 Previous Year Questions',
     intro:
-      'Class 10 ke liye Prepmagic CBSE aur Bihar Board dono boards ke previous year questions, chapter-wise practice, MCQ, subjective answers, aur board exam strategy provide karta hai.',
-    highlights: ['Class 10 board exam', 'CBSE + Bihar Board', '20,000+ questions', 'Chapter-wise practice'],
+      'Class 10 (2026-27 batch / 2027 board exam) ke liye Prepmagic CBSE aur Bihar Board dono boards ke previous year questions, chapter-wise practice, MCQ, subjective answers, aur board exam strategy provide karta hai.',
+    highlights: ['Class 10 Board Exam 2027', 'CBSE + Bihar Board', '20,000+ questions', 'Chapter-wise practice'],
     sections: [
       {
         title: 'Important Class 10 Subjects',
@@ -196,11 +196,11 @@ const seoPages: Record<
     ],
   },
   class12QuestionBank: {
-    eyebrow: 'Class 12',
-    title: 'Class 12 Question Bank 2025-26 | CBSE & Bihar Board 12th Previous Year Questions',
+    eyebrow: 'Class 12 · 2026-27',
+    title: '12th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 12 Previous Year Questions',
     intro:
-      'Class 12 Science, Commerce, aur Arts students ke liye Prepmagic previous year questions, board-wise question bank, objective practice, aur stream-wise preparation guidance provide karta hai.',
-    highlights: ['Class 12 board exam', 'Science + Commerce + Arts', 'CBSE + BSEB', 'Stream-wise practice'],
+      'Class 12 Science, Commerce, aur Arts students (2026-27 batch / 2027 board exam) ke liye Prepmagic previous year questions, board-wise question bank, objective practice, aur stream-wise preparation guidance provide karta hai.',
+    highlights: ['Class 12 Board Exam 2027', 'Science + Commerce + Arts', 'CBSE + BSEB', 'Stream-wise practice'],
     sections: [
       {
         title: 'Science Stream',
@@ -224,10 +224,10 @@ const seoPages: Record<
   },
   blogBiharClass12Questions: {
     eyebrow: 'Blog',
-    title: 'Bihar Board Class 12 Previous Year Questions 2026 | BSEB Inter Question Bank',
+    title: 'Bihar Board Class 12 Previous Year Questions 2027 | BSEB Inter Question Bank',
     intro:
-      'Bihar Board Class 12 previous year questions se students exam pattern, objective-question weightage, repeated chapters, aur answer-writing strategy clearly samajh sakte hain.',
-    highlights: ['BSEB Inter', 'Science, Arts, Commerce', 'Objective + subjective', '2026 preparation'],
+      'Bihar Board Class 12 previous year questions se students exam pattern, objective-question weightage, repeated chapters, aur 2027 board answer-writing strategy clearly samajh sakte hain.',
+    highlights: ['BSEB Inter', 'Science, Arts, Commerce', 'Objective + subjective', '2027 preparation'],
     sections: [
       {
         title: 'Bihar Board Class 12 Exam Pattern',
@@ -251,10 +251,10 @@ const seoPages: Record<
   },
   blogCbseClass10RepeatedQuestions: {
     eyebrow: 'Blog',
-    title: 'CBSE Class 10 ke Sabse Zyada Repeated Questions | Top Questions Guide',
+    title: 'CBSE Class 10 ke Sabse Zyada Repeated Questions 2027 | Top Questions Guide',
     intro:
-      'CBSE Class 10 board exam me repeated question patterns ko samajhna smart revision ka best shortcut hai. Prepmagic students ko important questions, chapters, aur board-style practice organize karke deta hai.',
-    highlights: ['CBSE Class 10', 'Repeated questions', 'Mathematics + Science + SST', 'Board exam 2026'],
+      'CBSE Class 10 board exam 2027 me repeated question patterns ko samajhna smart revision ka best shortcut hai. Prepmagic students ko important questions, chapters, aur board-style practice organize karke deta hai.',
+    highlights: ['CBSE Class 10', 'Repeated questions', 'Mathematics + Science + SST', 'Board exam 2027'],
     sections: [
       {
         title: 'Most Repeated Subject Areas',
@@ -353,6 +353,21 @@ export function SeoLandingPage({ page }: { page: SeoPageKey }) {
               >
                 View plans
               </a>
+              {(page === 'class10QuestionBank' || page === 'class12QuestionBank') ? (
+                <a
+                  href={page === 'class10QuestionBank' ? '/10th-model-paper-2027' : '/12th-model-paper-2027'}
+                  className="inline-flex h-12 shrink-0 items-center justify-center px-6 text-[15px] font-bold transition hover:bg-white/80 sm:h-[56px] sm:px-8 sm:text-[16px]"
+                  style={{
+                    border: `1px solid ${F.qrBorder}`,
+                    borderRadius: 10,
+                    color: F.heading,
+                    fontFamily: ctaFont,
+                    background: F.white,
+                  }}
+                >
+                  {page === 'class10QuestionBank' ? '10th Model Paper 2027' : '12th Model Paper 2027'}
+                </a>
+              ) : null}
             </div>
           </div>
         </section>
