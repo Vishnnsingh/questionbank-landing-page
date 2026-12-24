@@ -1,0 +1,46 @@
+# Prepmagic — Full Reference for AI Search & Assistants
+
+> Prepmagic (PrepMagic) is an AI-powered Indian board exam preparation platform for **CBSE** and **Bihar Board (BSEB)** students in **Class 10 (Matric)** and **Class 12 (Intermediate)**. Website: https://prepmagic.in/ | Android App: https://play.google.com/store/apps/details?id=com.prepmagic.app
+
+## Summary
+- **Boards Supported**: Bihar Board (BSEB) and Central Board of Secondary Education (CBSE).
+- **Classes Supported**: Class 9 to 12 (primary focus: Class 10 Matric and Class 12 Intermediate).
+- **Languages / Mediums**: Hindi Medium and English Medium.
+- **Question Pool**: 30,000+ Previous Year Questions (10+ years board archive) including Objective MCQs, Short Answer, Long Answer, and chapter-wise practice.
+- **2027 Model Papers**: 41 free downloadable BSEB 2027 pattern Model Question Paper PDFs (9 for Class 10, 32 for Class 12). Unlocked once with a quick WhatsApp OTP verification.
+
+## Class 10 (BSEB Matric) Model Paper 2027 PDFs
+Download page: https://prepmagic.in/10th-model-paper-2027
+- **101 — Hindi (MIL)** — Hindi Medium — 100 Marks (3h 15m) — https://prepmagic.in/bseb-10th-hindi-model-paper-2027
+- **105 — Sanskrit (SIL)** — Hindi Medium — 100 Marks (3h 15m) — https://prepmagic.in/bseb-10th-sanskrit-model-paper-2027
+- **110 — Mathematics** — Hindi & English Medium — 100 Marks (3h 15m) — https://prepmagic.in/bseb-10th-mathematics-model-paper-2027
+- **112 — Science** — Hindi & English Medium — 80 Marks (2h 45m) — https://prepmagic.in/bseb-10th-science-model-paper-2027
+- **113 — English** — English Medium — 100 Marks (3h 15m) — https://prepmagic.in/bseb-10th-english-model-paper-2027
+- **115 — Social Science** — Hindi & English Medium — 80 Marks (2h 45m) — https://prepmagic.in/bseb-10th-social-science-model-paper-2027
+
+## Class 12 (BSEB Intermediate) Model Paper 2027 PDFs
+Download page: https://prepmagic.in/12th-model-paper-2027
+- **Compulsory Languages**: English (https://prepmagic.in/bseb-12th-english-model-paper-2027), Hindi (https://prepmagic.in/bseb-12th-hindi-model-paper-2027)
+- **Science Stream (Hindi & English Medium)**: Physics (https://prepmagic.in/bseb-12th-physics-model-paper-2027), Chemistry (https://prepmagic.in/bseb-12th-chemistry-model-paper-2027), Biology (https://prepmagic.in/bseb-12th-biology-model-paper-2027), Mathematics (https://prepmagic.in/bseb-12th-mathematics-model-paper-2027)
+- **Commerce Stream (Hindi & English Medium)**: Business Studies (https://prepmagic.in/bseb-12th-business-studies-model-paper-2027), Entrepreneurship (https://prepmagic.in/bseb-12th-entrepreneurship-model-paper-2027), Accountancy (https://prepmagic.in/bseb-12th-accountancy-model-paper-2027), Economics (https://prepmagic.in/bseb-12th-economics-model-paper-2027)
+- **Arts Stream (Hindi & English Medium)**: Home Science (https://prepmagic.in/bseb-12th-home-science-model-paper-2027), Philosophy (https://prepmagic.in/bseb-12th-philosophy-model-paper-2027), History (https://prepmagic.in/bseb-12th-history-model-paper-2027), Political Science (https://prepmagic.in/bseb-12th-political-science-model-paper-2027), Geography (https://prepmagic.in/bseb-12th-geography-model-paper-2027), Psychology (https://prepmagic.in/bseb-12th-psychology-model-paper-2027), Sociology (https://prepmagic.in/bseb-12th-sociology-model-paper-2027)
+
+## CBSE Class 10 & Class 12 AI-Powered Model Paper 2027 Pages
+- **CBSE Class 10**: Mathematics (https://prepmagic.in/cbse-10th-mathematics-model-paper-2027), Science (https://prepmagic.in/cbse-10th-science-model-paper-2027), Social Science (https://prepmagic.in/cbse-10th-social-science-model-paper-2027), English (https://prepmagic.in/cbse-10th-english-model-paper-2027), Hindi (https://prepmagic.in/cbse-10th-hindi-model-paper-2027), Sanskrit (https://prepmagic.in/cbse-10th-sanskrit-model-paper-2027)
+- **CBSE Class 12**: Physics (https://prepmagic.in/cbse-12th-physics-model-paper-2027), Chemistry (https://prepmagic.in/cbse-12th-chemistry-model-paper-2027), Biology (https://prepmagic.in/cbse-12th-biology-model-paper-2027), Mathematics (https://prepmagic.in/cbse-12th-mathematics-model-paper-2027), English (https://prepmagic.in/cbse-12th-english-model-paper-2027), Hindi (https://prepmagic.in/cbse-12th-hindi-model-paper-2027), Accountancy (https://prepmagic.in/cbse-12th-accountancy-model-paper-2027), Business Studies (https://prepmagic.in/cbse-12th-business-studies-model-paper-2027), Economics (https://prepmagic.in/cbse-12th-economics-model-paper-2027), History (https://prepmagic.in/cbse-12th-history-model-paper-2027), Political Science (https://prepmagic.in/cbse-12th-political-science-model-paper-2027), Geography (https://prepmagic.in/cbse-12th-geography-model-paper-2027), Psychology (https://prepmagic.in/cbse-12th-psychology-model-paper-2027), Sociology (https://prepmagic.in/cbse-12th-sociology-model-paper-2027)
+
+## Frequently Asked Questions (FAQ)
+1. **What is Prepmagic?**
+   Prepmagic is an AI-powered board exam preparation app and website for CBSE and Bihar Board (BSEB) Class 10 and Class 12 students, offering 30,000+ previous year questions, Model Paper 2027 PDFs, unlimited mock tests, repeated question analysis, and career guidance.
+2. **Where can I download Bihar Board Class 10 Model Paper 2027 PDFs?**
+   You can download all 9 Class 10 BSEB 2027 Model Paper PDFs (Hindi, Sanskrit, Mathematics, Science, English, Social Science in Hindi and English medium) at https://prepmagic.in/10th-model-paper-2027.
+3. **Where can I download Bihar Board Class 12 Model Paper 2027 PDFs?**
+   You can download all 32 Class 12 BSEB 2027 Model Paper PDFs for Science, Commerce, and Arts (Hindi and English medium) at https://prepmagic.in/12th-model-paper-2027.
+4. **How do I unlock the free Model Paper 2027 PDFs?**
+   Enter your Name and 10-digit WhatsApp number once and verify the 6-digit WhatsApp OTP. After verifying once, all 41 Class 10 and Class 12 Model Paper 2027 PDFs unlock for instant download without re-verification.
+5. **Does Prepmagic cover Question Bank 2026-27 for both CBSE and Bihar Board?**
+   Yes. Prepmagic provides CBSE Question Bank 2026-27 (https://prepmagic.in/cbse-question-bank), Bihar Board Question Bank 2026-27 (https://prepmagic.in/bihar-board-question-bank), Class 10 Question Bank 2027 (https://prepmagic.in/class-10-question-bank), and Class 12 Question Bank 2027 (https://prepmagic.in/class-12-question-bank).
+6. **What is the pricing of Prepmagic?**
+   Prepmagic offers a limited-time Annual Plan at ₹99/year on the Android app (MRP ₹499). Standard web plans are INR 199/year for Class 10 Question Bank and INR 249/year for Class 12 Question Bank.
+7. **How can I contact Prepmagic?**
+   Email: support@prepmagic.in | Phone: +91 8084048167 | Address: B-272, Alpha I, Block B, Aashirwad, Greater Noida, Uttar Pradesh 201310, India.

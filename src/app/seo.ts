@@ -10,14 +10,16 @@ import { generalFaqs } from './lib/faq-data';
 export { SITE_URL, SUPPORT_EMAIL };
 export const SITE_NAME = 'Prepmagic';
 export const SUPPORT_PHONE = '8084048167';
-export const PRODUCT_IMAGE_URL = `${SITE_URL}/images/og-homepage.jpg`;
+// SITE_URL must be your real, public production URL, not a preview URL.
+const BASE_URL = SITE_URL.replace(/\/+$/, '');
+export const PRODUCT_IMAGE_URL = `${BASE_URL}/images/og-homepage.jpg`;
 
 export const products = [
   {
     name: 'Class 10 Question Bank',
     description:
       'One-year access to CBSE and Bihar Board Class 10 previous year questions, objective practice, mock tests, analytics, and chapter-wise preparation.',
-    price: 199,
+    price: 99,
     currency: 'INR',
     duration: 'One Year',
   },
@@ -25,131 +27,144 @@ export const products = [
     name: 'Class 12 Question Bank',
     description:
       'One-year access to CBSE and Bihar Board Class 12 previous year questions, stream-wise practice, mock tests, analytics, and board exam preparation.',
-    price: 249,
+    price: 99,
     currency: 'INR',
     duration: 'One Year',
   },
 ];
 
-export const pageMeta = {
-  home: {
-    title: 'Prepmagic - CBSE & Bihar Board Question Bank App | Class 10 & 12',
-    description:
-      'Prepmagic par CBSE aur Bihar Board ke 20,000+ previous year questions practice karo. Class 10 aur 12 ke liye Objective, Subjective, Short aur Long Answer questions.',
-    path: '/',
-  },
-  about: {
-    title: 'About Prepmagic | India Board Exam Preparation App',
-    description:
-      'Prepmagic features explained: 10 years question bank, AI exam prediction, repeated questions, mock tests, topic insights, tracking, syllabus coverage, and career assistant.',
-    path: '/about',
-  },
-  contact: {
-    title: 'Contact Us | Prepmagic',
-    description:
-      'Contact Prepmagic for app support, payments, refunds, account help, and CBSE or Bihar Board question bank assistance.',
-    path: '/contact-us',
-  },
-  signup: {
-    title: 'Sign Up | Prepmagic',
-    description:
-      'Create your Prepmagic student account for CBSE and Bihar Board Class 10 and 12 question bank, mock tests, and exam preparation.',
-    path: '/signup',
-  },
-  onboarding: {
-    title: 'Onboarding | Prepmagic',
-    description:
-      'Complete your Prepmagic profile with class, board, gender and location after creating your account.',
-    path: '/onboarding',
-  },
-  choosePlan: {
-    title: 'Choose Plan | Prepmagic',
-    description:
-      'Choose Prepmagic 2-day trial or 1-year Class 10 or Class 12 question bank plan with exclusive discount.',
-    path: '/choose-plan',
-  },
-  paymentLogin: {
-    title: 'Login for Payment | Prepmagic',
-    description:
-      'Sign in to your Prepmagic account with email and password to choose a subscription plan and pay.',
-    path: '/login',
-  },
-  terms: {
-    title: 'Terms & Conditions | Prepmagic',
-    description:
-      'Read the terms and conditions for using Prepmagic products, services, study material, mock tests, and subscriptions.',
-    path: '/terms-and-conditions',
-  },
-  refunds: {
-    title: 'Refunds & Cancellations | Prepmagic',
-    description:
-      'Read the refund and cancellation policy for Prepmagic Class 10 and Class 12 question bank plans priced in INR.',
-    path: '/refunds-and-cancellations',
-  },
-  privacy: {
-    title: 'Privacy Policy | Prepmagic',
-    description:
-      'Learn how Prepmagic handles student account data, support requests, payment records, and app usage information.',
-    path: '/privacy-policy',
-  },
-  deleteAccount: {
-    title: 'Delete Your PrepMagic Account | Account Deletion Guide',
-    description:
-      'How to permanently delete your PrepMagic account from the app, what data is removed, and what may be retained for legal compliance.',
-    path: '/delete-account',
-  },
-  cbseQuestionBank: {
-    title: 'CBSE Question Bank 2026-27 | Class 10 & 12 Previous Year Questions | Prepmagic',
-    description:
-      'CBSE question bank 2026-27 mein 20,000+ previous year questions, MCQ, subjective, short aur long answer questions. Class 10 aur 12 ke liye 2027 board exam preparation.',
-    path: '/cbse-question-bank',
-  },
-  biharBoardQuestionBank: {
-    title: 'Bihar Board Question Bank 2026-27 | BSEB Class 10 & 12 Questions | Prepmagic',
-    description:
-      'Bihar Board BSEB question bank 2026-27 mein 20,000+ previous year questions. Class 10 aur 12 ke Objective, Subjective, Short aur Long Answer questions.',
-    path: '/bihar-board-question-bank',
-  },
-  class10QuestionBank: {
-    title: '10th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 10 | Prepmagic',
-    description:
-      'Class 10 question bank 2026-27 (2027 board exam) mein CBSE aur Bihar Board ke 20,000+ previous year questions. Mathematics, Science, Social Science, Hindi, English practice.',
-    path: '/class-10-question-bank',
-  },
-  class12QuestionBank: {
-    title: '12th Question Bank 2027 (2026-27) | CBSE & Bihar Board Class 12 | Prepmagic',
-    description:
-      'Class 12 question bank 2026-27 (2027 board exam) mein CBSE aur Bihar Board ke previous year questions. Physics, Chemistry, Biology, Maths, Accountancy, Economics, History practice.',
-    path: '/class-12-question-bank',
-  },
-  modelPaper2027Class10: {
-    title: '10th Model Paper 2027 | Bihar Board (BSEB) Class 10 PDF Download | Prepmagic',
-    description:
-      'Download free Bihar Board (BSEB) Class 10 Matric Model Paper 2027 PDFs for Hindi, Sanskrit, Mathematics, Science, English, and Social Science.',
-    path: '/10th-model-paper-2027',
-  },
-  modelPaper2027Class12: {
-    title: '12th Model Paper 2027 | Bihar Board (BSEB) Class 12 PDF Download | Prepmagic',
-    description:
-      'Download free Bihar Board (BSEB) Class 12 Intermediate Model Paper 2027 PDFs for Science, Commerce, Arts, Hindi, and English.',
-    path: '/12th-model-paper-2027',
-  },
-  blogBiharClass12Questions: {
-    title: 'Bihar Board Class 12 Previous Year Questions 2027 | Prepmagic Blog',
-    description:
-      'Bihar Board Class 12 Inter previous year questions, BSEB exam pattern, important subjects, and 2027 preparation strategy.',
-    path: '/blog/bihar-board-class-12-previous-year-questions',
-  },
-  blogCbseClass10RepeatedQuestions: {
-    title: 'CBSE Class 10 Most Repeated Questions 2027 | Prepmagic Blog',
-    description:
-      'CBSE Class 10 board exam 2027 ke most repeated questions, important chapters, and subject-wise board preparation guide.',
-    path: '/blog/cbse-class-10-most-repeated-questions',
-  },
+export type PageMetadata = {
+  title: string;
+  description: string;
+  path: string;
+  robots: 'index, follow' | 'noindex, follow';
 };
 
+// Apply robots in the page head; this configuration alone does not block indexing.
+export const pageMeta = {
+  home: {
+    title: "CBSE & Bihar Board Question Bank: Class 10, 12 | Prepmagic",
+    description: "Prepare for CBSE and Bihar Board Class 10 and 12 exams with previous year questions, chapter-wise practice, mock tests and progress tracking.",
+    path: "/",
+    robots: "index, follow",
+  },
+  about: {
+    title: "About Prepmagic | CBSE & Bihar Board Exam Preparation",
+    description: "Learn how Prepmagic supports Class 10 and 12 board exam preparation with previous year questions, mock tests, chapter-wise practice and progress tracking.",
+    path: "/about",
+    robots: "index, follow",
+  },
+  contact: {
+    title: "Contact Prepmagic | Student Support & Payment Help",
+    description: "Contact Prepmagic for help with your account, question bank access, subscription payments and refund requests for Class 10 and 12 plans.",
+    path: "/contact-us",
+    robots: "index, follow",
+  },
+  signup: {
+    title: "Create Your Student Account | Prepmagic",
+    description: "Create a Prepmagic account to access CBSE and Bihar Board Class 10 and 12 question banks, practice questions and mock tests.",
+    path: "/signup",
+    robots: "noindex, follow",
+  },
+  onboarding: {
+    title: "Set Up Your Student Profile | Prepmagic",
+    description: "Set up your Prepmagic student profile and choose your class and board to personalise your board exam preparation.",
+    path: "/onboarding",
+    robots: "noindex, follow",
+  },
+  choosePlan: {
+    title: "Class 10 & 12 Question Bank Plans & Pricing | Prepmagic",
+    description: "Compare Prepmagic one-year question bank plans: Class 10 for INR 99 and Class 12 for INR 99. Practice CBSE and Bihar Board exam questions.",
+    path: "/choose-plan",
+    robots: "index, follow",
+  },
+  paymentLogin: {
+    title: "Sign In to Your Account | Prepmagic",
+    description: "Sign in to your Prepmagic student account to choose your question bank subscription and continue to payment.",
+    path: "/login",
+    robots: "noindex, follow",
+  },
+  terms: {
+    title: "Terms & Conditions | Prepmagic",
+    description: "Read the terms for using Prepmagic question banks, study materials, mock tests and Class 10 and 12 subscriptions.",
+    path: "/terms-and-conditions",
+    robots: "index, follow",
+  },
+  refunds: {
+    title: "Refunds & Cancellations | Prepmagic",
+    description: "Read the Prepmagic refund and cancellation policy for Class 10 and 12 question bank subscriptions and payment-related requests.",
+    path: "/refunds-and-cancellations",
+    robots: "index, follow",
+  },
+  privacy: {
+    title: "Privacy Policy | Prepmagic",
+    description: "Read how Prepmagic handles student account information, support requests, payment records and app usage data.",
+    path: "/privacy-policy",
+    robots: "index, follow",
+  },
+  deleteAccount: {
+    title: "Delete Your Prepmagic Account | Account Deletion Guide",
+    description: "Learn how to request permanent deletion of your Prepmagic account, which data is removed and which records may need to be retained.",
+    path: "/delete-account",
+    robots: "index, follow",
+  },
+  cbseQuestionBank: {
+    title: "CBSE Question Bank 2027: Class 10 & 12 | Prepmagic",
+    description: "Practise CBSE Class 10 and 12 previous year questions for the 2027 board exams. Explore MCQs, short answers and long answers with Prepmagic.",
+    path: "/cbse-question-bank",
+    robots: "index, follow",
+  },
+  biharBoardQuestionBank: {
+    title: "Bihar Board Question Bank 2027: Class 10 & 12 | Prepmagic",
+    description: "Practise Bihar Board Class 10 and 12 previous year questions for the 2027 BSEB exams, including objective, short-answer and long-answer questions.",
+    path: "/bihar-board-question-bank",
+    robots: "index, follow",
+  },
+  class10QuestionBank: {
+    title: "Class 10 Question Bank 2027: CBSE & BSEB | Prepmagic",
+    description: "Prepare for CBSE and Bihar Board Class 10 exams with previous year questions in Maths, Science, Social Science, Hindi and English.",
+    path: "/class-10-question-bank",
+    robots: "index, follow",
+  },
+  class12QuestionBank: {
+    title: "Class 12 Question Bank 2027: CBSE & BSEB | Prepmagic",
+    description: "Prepare for CBSE and Bihar Board Class 12 exams with previous year questions and subject-wise practice for Science, Commerce and Arts.",
+    path: "/class-12-question-bank",
+    robots: "index, follow",
+  },
+  modelPaper2027Class10: {
+    title: "Bihar Board Class 10 Model Paper 2027 PDF | Prepmagic",
+    description: "Find Bihar Board Class 10 model paper 2027 PDFs for Maths, Science, Social Science, Hindi, English and Sanskrit to support your exam preparation.",
+    path: "/10th-model-paper-2027",
+    robots: "index, follow",
+  },
+  modelPaper2027Class12: {
+    title: "Bihar Board Class 12 Model Paper 2027 PDF | Prepmagic",
+    description: "Find Bihar Board Class 12 model paper 2027 PDFs for Science, Commerce, Arts, Hindi and English to support your BSEB exam preparation.",
+    path: "/12th-model-paper-2027",
+    robots: "index, follow",
+  },
+  blogBiharClass12Questions: {
+    title: "Bihar Board Class 12 Previous Year Questions | Prepmagic",
+    description: "Explore Bihar Board Class 12 previous year questions, the BSEB exam pattern and subject-wise preparation tips for the 2027 board exams.",
+    path: "/blog/bihar-board-class-12-previous-year-questions",
+    robots: "index, follow",
+  },
+  blogCbseClass10RepeatedQuestions: {
+    title: "CBSE Class 10 Repeated Questions & Exam Tips | Prepmagic",
+    description: "Explore repeated CBSE Class 10 questions, important chapters and subject-wise preparation tips to plan your practice for the 2027 board exams.",
+    path: "/blog/cbse-class-10-most-repeated-questions",
+    robots: "index, follow",
+  },
+} satisfies Record<string, PageMetadata>;
+
+export type PageMetaKey = keyof typeof pageMeta;
+
 export function absoluteUrl(path: string) {
-  return `${SITE_URL}${path === '/' ? '' : path}`;
+  if (!path.startsWith('/') || path.startsWith('//')) {
+    throw new Error('absoluteUrl expects a site-relative path starting with a single slash.');
+  }
+  return `${BASE_URL}${path === '/' ? '' : path}`;
 }
 
 export function buildHomeJsonLd() {
@@ -158,11 +173,11 @@ export function buildHomeJsonLd() {
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
+        '@id': `${BASE_URL}/#organization`,
         name: SITE_NAME,
-        url: SITE_URL,
+        url: BASE_URL,
         email: SUPPORT_EMAIL,
-        telephone: SUPPORT_PHONE,
+        telephone: `+91${SUPPORT_PHONE}`,
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Patna',
@@ -173,23 +188,22 @@ export function buildHomeJsonLd() {
           { '@type': 'State', name: 'Bihar' },
           { '@type': 'Country', name: 'India' },
         ],
-        sameAs: [],
       },
       {
         '@type': 'WebSite',
-        '@id': `${SITE_URL}/#website`,
+        '@id': `${BASE_URL}/#website`,
         name: SITE_NAME,
-        url: SITE_URL,
-        publisher: { '@id': `${SITE_URL}/#organization` },
+        url: BASE_URL,
+        publisher: { '@id': `${BASE_URL}/#organization` },
         inLanguage: ['en-IN', 'hi-IN'],
       },
       {
         '@type': 'MobileApplication',
-        '@id': `${SITE_URL}/#app`,
+        '@id': `${BASE_URL}/#app`,
         name: SITE_NAME,
         operatingSystem: 'Android',
         applicationCategory: 'EducationalApplication',
-        url: SITE_URL,
+        url: BASE_URL,
         description: pageMeta.home.description,
         offers: products.map((product) => ({
           '@type': 'Offer',
@@ -197,12 +211,16 @@ export function buildHomeJsonLd() {
           price: product.price,
           priceCurrency: product.currency,
           availability: SCHEMA_IN_STOCK,
+          url: absoluteUrl('/choose-plan'),
+          description: `${product.duration} access.`,
           category: 'Education',
         })),
-        publisher: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': `${BASE_URL}/#organization` },
       },
-      ...products.map((product) => ({
+      ...products.map((product, index) => ({
         '@type': 'Product',
+        '@id': `${BASE_URL}/#product-class-${index === 0 ? '10' : '12'}`,
+        url: absoluteUrl(index === 0 ? '/class-10-question-bank' : '/class-12-question-bank'),
         name: product.name,
         description: product.description,
         image: PRODUCT_IMAGE_URL,
@@ -210,8 +228,7 @@ export function buildHomeJsonLd() {
           '@type': 'Brand',
           name: SITE_NAME,
         },
-        category: 'Bihar Board exam preparation app',
-        areaServed: 'IN',
+        category: 'CBSE and Bihar Board exam preparation',
         offers: {
           '@type': 'Offer',
           name: product.name,
@@ -219,11 +236,16 @@ export function buildHomeJsonLd() {
           priceCurrency: product.currency,
           availability: SCHEMA_IN_STOCK,
           itemCondition: SCHEMA_NEW_CONDITION,
-          url: absoluteUrl('/#pricing'),
+          url: absoluteUrl('/choose-plan'),
+          seller: { '@id': `${BASE_URL}/#organization` },
+          description: `${product.duration} access.`,
         },
       })),
       {
+        // Keep this node only if these exact FAQs are visible on the homepage.
         '@type': 'FAQPage',
+        '@id': `${BASE_URL}/#faq`,
+        url: absoluteUrl('/'),
         mainEntity: generalFaqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -235,4 +257,51 @@ export function buildHomeJsonLd() {
       },
     ],
   };
+}
+
+
+/** Use these values in your existing head/SEO component on every page. */
+export function buildPageSeo(key: PageMetaKey) {
+  const meta = pageMeta[key];
+  const canonical = absoluteUrl(meta.path);
+  return {
+    ...meta,
+    canonical,
+    openGraph: {
+      type: 'website',
+      siteName: SITE_NAME,
+      title: meta.title,
+      description: meta.description,
+      url: canonical,
+      images: [{ url: PRODUCT_IMAGE_URL, alt: 'Prepmagic board exam preparation' }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: meta.title,
+      description: meta.description,
+      image: PRODUCT_IMAGE_URL,
+    },
+  };
+}
+
+/** Public page identity; do not add product offers to unrelated pages. */
+export function buildPageJsonLd(key: PageMetaKey) {
+  const meta = pageMeta[key];
+  if (meta.robots === 'noindex, follow') return null;
+  const url = absoluteUrl(meta.path);
+  return {
+    '@context': SCHEMA_ORG_URL,
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: meta.title,
+    description: meta.description,
+    isPartOf: { '@id': `${BASE_URL}/#website` },
+    publisher: { '@id': `${BASE_URL}/#organization` },
+  };
+}
+
+/** Prevent HTML/script termination when embedding JSON-LD in a script tag. */
+export function serializeJsonLd(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c');
 }

@@ -21,7 +21,10 @@ import { VerifyMobilePage } from './components/VerifyMobilePage';
 import { OnboardingPage } from './components/OnboardingPage';
 import { AboutPage } from './components/AboutPage';
 import { ModelPaper2027Page } from './components/ModelPaper2027Page';
+import { SubjectModelPaper2027Page } from './components/SubjectModelPaper2027Page';
+import { findSubjectModelPaperByPath } from './data/model-paper-subjects';
 import { OfferPopupModal } from './components/OfferPopupModal';
+import { AdSenseBanner } from './components/AdSenseBanner';
 import { DeleteAccountPage } from './components/DeleteAccountPage';
 import { SideNav } from './components/SideNav';
 import { SmoothScroll } from './components/SmoothScroll';
@@ -132,6 +135,11 @@ export default function App() {
     return <ModelPaper2027Page classLevel="12" />;
   }
 
+  const subjectModelPaper = findSubjectModelPaperByPath(path);
+  if (subjectModelPaper) {
+    return <SubjectModelPaper2027Page item={subjectModelPaper} />;
+  }
+
   if (path === '/blog/bihar-board-class-12-previous-year-questions') {
     return <SeoLandingPage page="blogBiharClass12Questions" />;
   }
@@ -154,6 +162,7 @@ export default function App() {
           <MagicFormulaSection />
           <FindYourPerfectPlan />
           <SimpleScientificSection />
+          <AdSenseBanner slot="7022935153" className="my-6" />
           <ScrollSection>
             <Footer />
           </ScrollSection>

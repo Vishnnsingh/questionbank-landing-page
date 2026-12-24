@@ -1,26 +1,40 @@
 # Prepmagic
 
-> PrepMagic is an AI-powered educational technology platform built to transform the way students prepare for exams. Our mission is to make high-quality education accessible, affordable, and data-driven for every learner.
+> Prepmagic (PrepMagic) is India's AI-powered board exam preparation platform for **CBSE** and **Bihar Board (BSEB)** students in **Class 10 (Matric)** and **Class 12 (Intermediate)**. It provides 30,000+ previous year questions, Question Bank 2026-27, official-pattern Model Paper 2027 PDFs in Hindi & English medium, unlimited mock tests, AI exam prediction, and performance analytics.
 
-## About
-Designed for students from Classes 9 to 12, PrepMagic combines a comprehensive 10-year question bank, chapter-wise and subject-wise mock tests, intelligent performance analytics, and personalized learning insights in one powerful platform.
+## Official Links & App
+- **Website**: https://prepmagic.in/
+- **Android App (Google Play)**: https://play.google.com/store/apps/details?id=com.prepmagic.app
+- **Full AI/LLM Reference**: https://prepmagic.in/llms-full.txt
+- **Sitemap**: https://prepmagic.in/sitemap.xml
 
-Beyond exam preparation, PrepMagic connects students with their schools and coaching institutes, enabling access to exclusive mock tests, important questions, and academic resources directly from educators.
+## Key Pages (2026-27 Session / 2027 Board Exam)
+- **Home**: https://prepmagic.in/
+- **10th Model Paper 2027 (Bihar Board / BSEB Matric PDF Download)**: https://prepmagic.in/10th-model-paper-2027 — 9 subject PDFs in Hindi & English medium (Hindi 101, Sanskrit 105, Mathematics 110, Science 112, English 113, Social Science 115).
+- **12th Model Paper 2027 (Bihar Board / BSEB Inter PDF Download)**: https://prepmagic.in/12th-model-paper-2027 — 32 subject PDFs across Science, Commerce, and Arts in Hindi & English medium.
+- **10th Question Bank 2027 (2026-27)**: https://prepmagic.in/class-10-question-bank (alias: https://prepmagic.in/10th-question-bank-2027)
+- **12th Question Bank 2027 (2026-27)**: https://prepmagic.in/class-12-question-bank (alias: https://prepmagic.in/12th-question-bank-2027)
+- **CBSE Question Bank 2026-27**: https://prepmagic.in/cbse-question-bank
+- **Bihar Board Question Bank 2026-27**: https://prepmagic.in/bihar-board-question-bank
+- **Bihar Board Class 12 Previous Year Questions 2027**: https://prepmagic.in/blog/bihar-board-class-12-previous-year-questions
+- **CBSE Class 10 Most Repeated Questions 2027**: https://prepmagic.in/blog/cbse-class-10-most-repeated-questions
+- **Pricing & Plans**: https://prepmagic.in/choose-plan
+- **About Prepmagic**: https://prepmagic.in/about
+- **Contact Us**: https://prepmagic.in/contact-us
+
+## Core Features
+- **30,000+ Previous Year Questions (10+ Years Bank)**: Objective MCQ, short answer, long answer, and chapter-wise solutions for CBSE and BSEB.
+- **Free Model Paper 2027 PDFs**: Print-ready A4 Bihar Board (BSEB) Class 10 (9 PDFs) and Class 12 (32 PDFs) model papers watermarked with PrepMagic. One-time WhatsApp OTP verification unlocks all 41 PDFs for free.
+- **AI Exam Prediction & Most Repeated Questions**: Identifies high-probability chapters and frequently asked board questions.
+- **Unlimited Mock Tests & Performance Analytics**: Real exam-pattern timed tests with accuracy % and weak-chapter insights.
+- **Career Assistance**: Guided pathways after Class 10 and Class 12.
+
+## Pricing
+- **App Special Annual Offer**: ₹99/year (limited-time offer, MRP ₹499) via the Prepmagic Android app.
+- **Class 10 Question Bank Plan**: INR 199/year.
+- **Class 12 Question Bank Plan**: INR 249/year.
 
 ## Contact Information
 - **Support Email**: support@prepmagic.in
-- **Phone**: 8084048167
-- **Location**: B 272 alpha 1, Block B, Alpha I, Greater Noida, Uttar
-Pradesh 201310, India, B block, Aashirwad, Uttar
-Pradesh, Noida, 201310
-
-## Key Links
-- **Home**: https://prepmagic.in/
-- **Pricing & Plans**: https://prepmagic.in/choose-plan
-- **About Us**: https://prepmagic.in/about
-- **Contact Us**: https://prepmagic.in/contact-us
-
-## Offerings
-Prepmagic offers Class 10 and Class 12 one-year question bank plans for CBSE and Bihar Board students.
-- **Class 10 Question Bank**: One-year access to previous year questions, objective practice, mock tests, analytics, and chapter-wise preparation (INR 199/year).
-- **Class 12 Question Bank**: One-year access to stream-wise practice, mock tests, analytics, and board exam preparation (INR 249/year).
+- **Phone**: +91 8084048167
+- **Office**: B-272, Alpha I, Block B, Aashirwad, Greater Noida, Uttar Pradesh 201310, India

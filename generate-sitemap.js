@@ -20,6 +20,53 @@ const routes = [
   '/12th-question-bank-2027',
   '/10th-model-paper-2027',
   '/12th-model-paper-2027',
+  // BSEB Class 10 Subject Model Papers 2027
+  '/bseb-10th-hindi-model-paper-2027',
+  '/bseb-10th-sanskrit-model-paper-2027',
+  '/bseb-10th-mathematics-model-paper-2027',
+  '/bseb-10th-science-model-paper-2027',
+  '/bseb-10th-english-model-paper-2027',
+  '/bseb-10th-social-science-model-paper-2027',
+  // BSEB Class 12 Subject Model Papers 2027
+  '/bseb-12th-english-model-paper-2027',
+  '/bseb-12th-hindi-model-paper-2027',
+  '/bseb-12th-physics-model-paper-2027',
+  '/bseb-12th-chemistry-model-paper-2027',
+  '/bseb-12th-biology-model-paper-2027',
+  '/bseb-12th-mathematics-model-paper-2027',
+  '/bseb-12th-business-studies-model-paper-2027',
+  '/bseb-12th-entrepreneurship-model-paper-2027',
+  '/bseb-12th-accountancy-model-paper-2027',
+  '/bseb-12th-economics-model-paper-2027',
+  '/bseb-12th-home-science-model-paper-2027',
+  '/bseb-12th-philosophy-model-paper-2027',
+  '/bseb-12th-history-model-paper-2027',
+  '/bseb-12th-political-science-model-paper-2027',
+  '/bseb-12th-geography-model-paper-2027',
+  '/bseb-12th-psychology-model-paper-2027',
+  '/bseb-12th-sociology-model-paper-2027',
+  // CBSE Class 10 Subject Model Papers 2027
+  '/cbse-10th-mathematics-model-paper-2027',
+  '/cbse-10th-science-model-paper-2027',
+  '/cbse-10th-social-science-model-paper-2027',
+  '/cbse-10th-english-model-paper-2027',
+  '/cbse-10th-hindi-model-paper-2027',
+  '/cbse-10th-sanskrit-model-paper-2027',
+  // CBSE Class 12 Subject Model Papers 2027
+  '/cbse-12th-physics-model-paper-2027',
+  '/cbse-12th-chemistry-model-paper-2027',
+  '/cbse-12th-biology-model-paper-2027',
+  '/cbse-12th-mathematics-model-paper-2027',
+  '/cbse-12th-english-model-paper-2027',
+  '/cbse-12th-hindi-model-paper-2027',
+  '/cbse-12th-accountancy-model-paper-2027',
+  '/cbse-12th-business-studies-model-paper-2027',
+  '/cbse-12th-economics-model-paper-2027',
+  '/cbse-12th-history-model-paper-2027',
+  '/cbse-12th-political-science-model-paper-2027',
+  '/cbse-12th-geography-model-paper-2027',
+  '/cbse-12th-psychology-model-paper-2027',
+  '/cbse-12th-sociology-model-paper-2027',
   '/blog/bihar-board-class-12-previous-year-questions',
   '/blog/cbse-class-10-most-repeated-questions',
   '/signup',
@@ -42,9 +89,11 @@ const generateSitemap = () => {
     if (route === '/') {
       priority = 1.0;
       changefreq = 'weekly';
+    } else if (route.includes('model-paper-2027') || route.includes('question-bank')) {
+      priority = 0.9;
+      changefreq = 'weekly';
     } else if (
-      route.includes('question-bank') || 
-      route.includes('blog') || 
+      route.includes('blog') ||
       route === '/about'
     ) {
       priority = 0.8;

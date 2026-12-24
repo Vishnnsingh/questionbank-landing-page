@@ -8,6 +8,12 @@ import {
   type ModelPaperLeadAction,
   type VerifiedModelPaperLead,
 } from '../api/model-paper-lead-api';
+import {
+  BSEB_10_SUBJECTS,
+  BSEB_12_SUBJECTS,
+  CBSE_10_SUBJECTS,
+  CBSE_12_SUBJECTS,
+} from '../data/model-paper-subjects';
 import { Footer } from './Footer';
 import {
   ModelPaperLeadModal,
@@ -613,6 +619,49 @@ export function ModelPaper2027Page({ classLevel = '10' }: { classLevel?: '10' | 
                 </div>
               </article>
             ))}
+          </section>
+
+          {/* Subject-wise SEO Internal Links (BSEB + CBSE) */}
+          <section className="mt-14 space-y-6 border-t border-slate-200 pt-10">
+            <div>
+              <h2
+                className="text-xl font-bold sm:text-2xl"
+                style={{ fontFamily: "'Playfair Display', Georgia, serif", color: F.heading }}
+              >
+                BSEB Class {classLevel} Subject-Wise Model Paper 2027 (Hindi &amp; English)
+              </h2>
+              <div className="mt-4 grid gap-2.5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                {(isClass12 ? BSEB_12_SUBJECTS : BSEB_10_SUBJECTS).map((s) => (
+                  <a
+                    key={s.path}
+                    href={s.path}
+                    className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-700 transition hover:border-[#0F8F84]/50 hover:bg-teal-50/40 hover:text-[#0F8F84]"
+                  >
+                    BSEB {classLevel}th {s.subject} Model Paper 2027
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <h2
+                className="text-xl font-bold sm:text-2xl"
+                style={{ fontFamily: "'Playfair Display', Georgia, serif", color: F.heading }}
+              >
+                CBSE Class {classLevel} Subject-Wise Model Paper 2027 (AI-Powered)
+              </h2>
+              <div className="mt-4 grid gap-2.5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                {(isClass12 ? CBSE_12_SUBJECTS : CBSE_10_SUBJECTS).map((s) => (
+                  <a
+                    key={s.path}
+                    href={s.path}
+                    className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-700 transition hover:border-[#0F8F84]/50 hover:bg-teal-50/40 hover:text-[#0F8F84]"
+                  >
+                    CBSE {classLevel}th {s.subject} Model Paper 2027
+                  </a>
+                ))}
+              </div>
+            </div>
           </section>
         </main>
 
